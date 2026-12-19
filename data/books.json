@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "year": 1937,
+    "isRead": true,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "isRead": false,
+    "createdAt": "2026-12-01T10:05:00.000Z",
+    "updatedAt": "2026-12-01T10:05:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4000-8000-000000000003",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "isRead": true,
+    "createdAt": "2026-12-01T10:10:00.000Z",
+    "updatedAt": "2026-12-01T10:10:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0004-4000-8000-000000000004",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isRead": true,
+    "createdAt": "2026-12-01T10:15:00.000Z",
+    "updatedAt": "2026-12-01T10:15:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0005-4000-8000-000000000005",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "year": 1866,
+    "isRead": false,
+    "createdAt": "2026-12-01T10:20:00.000Z",
+    "updatedAt": "2026-12-01T10:20:00.000Z"
+  }
+]
